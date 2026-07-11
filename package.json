@@ -1,0 +1,29 @@
+{
+  "name": "tp-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@discord-player/extractor": "^7.2.0",
+    "@discord-player/ffmpeg": "^7.2.0",
+    "@discordjs/builders": "^1.14.1",
+    "@discordjs/voice": "^0.19.2",
+    "axios": "^1.18.1",
+    "discord-player": "^7.2.0",
+    "discord.js": "^14.26.5",
+    "dotenv": "^17.4.2",
+    "ffmpeg-static": "^5.3.0",
+    "fs-extra": "^11.3.6",
+    "sqlite3": "^6.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
